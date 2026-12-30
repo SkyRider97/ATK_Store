@@ -1,0 +1,20 @@
+# File konfigurasi lokal
+.env
+.env.local
+
+# File sementara
+*.log
+*.tmp
+*.bak
+
+# Cache
+/cache/
+/tmp/
+
+# Editor
+.vscode/
+.idea/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
